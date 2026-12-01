@@ -6,13 +6,14 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class Game extends GameLibrary
+public class Game
 {
     // instance variables - replace the example below with your own
-    private String title;
-    private int AgeRating; 
+    protected String title;
+    protected int AgeRating; 
     protected double Rating;
-    private String platform; 
+    protected String platform; 
+    protected int maxPlayers;
 
     /**
      * Constructor for objects of class Game
@@ -25,8 +26,24 @@ public class Game extends GameLibrary
           this.platform = platform;
     }
     
+    public int getMaxPlayers(){
+        return maxPlayers;
+    }
+    
     public String getTitle(){
         return title; 
+    }
+    
+    public double getRating(){
+        return Rating;
+    }
+    
+    public String getPlatform(){
+        return platform;
+    }
+    
+    public int getAgeRating(){
+        return AgeRating;
     }
     
     public void setRating(double newRating){

@@ -1,0 +1,8 @@
+#BlueJ class context
+#Tue Dec 01 11:56:41 EST 2026
+comment0.target=Multiplayer
+comment1.params=title AgeRating Rating platform maxPlayers
+comment1.target=Multiplayer(java.lang.String, int, double, java.lang.String, int)
+comment2.target=void startGame()
+comment3.target=int getMaxPlayers()
+numComments=4

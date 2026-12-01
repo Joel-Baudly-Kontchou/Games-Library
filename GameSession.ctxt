@@ -1,0 +1,20 @@
+#BlueJ class context
+#Tue Dec 01 12:11:39 EST 2026
+comment0.target=GameSession
+comment0.text=\r\n Write a description of class GameSession here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.params=startTime endTime
+comment1.target=GameSession(double, double)
+comment1.text=\r\n Constructor for objects of class GameSession\r\n
+comment10.params=obj
+comment10.target=boolean equals(java.lang.Object)
+comment2.target=void startTime()
+comment3.target=void endTime()
+comment4.target=double getStartTime()
+comment5.target=double getEndTime()
+comment6.target=double getDuration()
+comment7.params=startTime
+comment7.target=void setStartTime(double)
+comment8.params=endTime
+comment8.target=void setEndTime(double)
+comment9.target=java.lang.String toString()
+numComments=11

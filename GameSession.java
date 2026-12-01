@@ -32,4 +32,33 @@ public class GameSession
         System.out.println("Game Ended at:" + endTime);
         System.out.println("Duration:" + duration); 
     }
+    
+    public double getStartTime() {
+    return startTime;
+    }
+
+    public double getEndTime() {
+    return endTime;
+    }
+
+    public double getDuration() {
+    return duration;
+    }
+
+    public void setStartTime(double startTime) {
+    this.startTime = startTime;
+    }
+
+    public void setEndTime(double endTime) {
+    this.endTime = endTime;
+    }
+
+    public String toString() {
+    return "Session from " + startTime + " to " + endTime + " (Duration: " + duration + ")";
+    }
+
+    public boolean equals(Object obj) {
+    GameSession other = (GameSession) obj;
+    return this.startTime == other.startTime && this.endTime == other.endTime;
+    }
 }

@@ -1,0 +1,21 @@
+#BlueJ class context
+#Tue Dec 01 12:06:03 EST 2026
+comment0.target=GameLibrary
+comment0.text=\r\n Write a description of class GameLibrary here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.target=GameLibrary()
+comment10.params=obj
+comment10.target=boolean equals(java.lang.Object)
+comment11.target=void menu()
+comment2.params=g
+comment2.target=void addGame(Game)
+comment3.target=void listGames()
+comment4.params=title newRating
+comment4.target=void rateGame(java.lang.String, double)
+comment5.target=void topRated()
+comment6.params=title
+comment6.target=void removeGame(java.lang.String)
+comment7.target=java.util.ArrayList getGames()
+comment8.params=games
+comment8.target=void setGames(java.util.ArrayList)
+comment9.target=java.lang.String toString()
+numComments=12
