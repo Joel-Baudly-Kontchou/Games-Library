@@ -1,4 +1,4 @@
-
+import java.util.ArrayList;
 /**
  * Write a description of class GameLibrary here.
  *
@@ -16,7 +16,12 @@ public class GameLibrary
     public GameLibrary()
     {
         // initialise instance variables
-        x = 0;
+        private String title;
+        private String platform;
+        private String genre;
+        private String ageRating;
+        private double ageRating;
+        private int RatingCount;
     }
 
     /**
@@ -25,9 +30,12 @@ public class GameLibrary
      * @param  y  a sample parameter for a method
      * @return    the sum of x and y
      */
-    public int sampleMethod(int y)
+    public Game (String title, String platform, String genre, String ageRating) 
     {
-        // put your code here
-        return x + y;
+        this.title = title;
+        this.platform = platform;
+        this.genre = genre;
+        this.ageRating = agerating
+        
     }
 }
