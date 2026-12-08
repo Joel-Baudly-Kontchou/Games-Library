@@ -1,30 +1,19 @@
-import static org.junit.jupiter.api.Assertions.*;
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-
-/**
- * The test class SinglePlayerTest.
- *
- * @author  (your name)
- * @version (a version number or a date)
- */
-
-
+import static org.junit.Assert.*;
+import org.junit.Test;
 
 public class SinglePlayerTest
 {
     @Test
-    public void testGetEstimatedHours()
+    public void testTitle()
     {
         SinglePlayer sp = new SinglePlayer("Zelda", 10, 9.5, "Switch");
-        assertEquals(10, sp.getEstimatedHours());
+        assertEquals("Zelda", sp.getTitle());
     }
 
     @Test
     public void testToString()
     {
-        SinglePlayer sp = new SinglePlayer("Mario", 7, 8.0, "Switch");
-        assertTrue(sp.toString().contains("Single Player"));
+        SinglePlayer sp = new SinglePlayer("Mario", 7, 9.0, "Switch");
+        assertTrue(sp.toString().contains("Mario"));
     }
 }

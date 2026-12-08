@@ -14,10 +14,13 @@ public class GameLibrary
 
     public GameLibrary()
     {
-        games = new ArrayList<>();
+        games.add(new SinglePlayer("Zelda", 10, 9.5, "Switch"));
+        games.add(new Multiplayer("Fifa 25", 3, 8.5, "PS5", 4));
+        games.add(new Online("Fortnite", 12, 8.0, "PC"));
+        games.add(new SinglePlayer("Mario Odyssey", 7, 9.0, "Switch"));
     }
-
-    public void addGame(Game g)
+    
+     public void addGame(Game g)
     {
         games.add(g);
     }
@@ -36,6 +39,10 @@ public class GameLibrary
             if(g.getTitle().equals(title)){
                 g.setRating(newRating);
                 break;
+            }
+            else if (newRating < 0 || newRating > 10) {
+                System.out.println("Rating must be between 0 and 10");
+                return;
             }
         }
     }

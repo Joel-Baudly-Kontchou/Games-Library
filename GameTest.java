@@ -1,14 +1,5 @@
-import static org.junit.jupiter.api.Assertions.*;
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-
-/**
- * The test class GameTest.
- *
- * @author  (your name)
- * @version (a version number or a date)
- */
+import static org.junit.Assert.*;
+import org.junit.Test;
 
 public class GameTest
 {
@@ -22,7 +13,7 @@ public class GameTest
     @Test
     public void testToString()
     {
-        Game g = new Game("Fifa", 12, 8.5, "PS5");
+        Game g = new Game("Fifa", 3, 8.5, "PS5");
         assertTrue(g.toString().contains("Fifa"));
     }
 }

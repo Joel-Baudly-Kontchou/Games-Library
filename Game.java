@@ -26,6 +26,20 @@ public class Game
           this.platform = platform;
     }
     
+    public String toString()
+    {
+         return title + " | " + platform + " | Age: " + AgeRating + " | Rating: " + Rating;
+    }
+
+    public boolean equals(Object obj)
+    {
+        if (obj == null || !(obj instanceof Game)) {
+           return false;
+        }
+        Game other = (Game) obj;
+        return this.title.equals(other.title);
+    }
+    
     public int getMaxPlayers(){
         return maxPlayers;
     }
