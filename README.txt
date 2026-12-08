@@ -43,24 +43,3 @@ USER INSTRUCTIONS:
 the user is able to review each class and inspect the classes, they can then construct an object from each class, and click inspect and check what  makes each class different from one another. then the user is able to see how the classes enumerate or inherit from other classes by observing the overall diagram that my teammates have made in bluej. They can also print library details from the library class, they can also print game details by invoking the "getDetails()String" method in the GAMES class. They can print game session log and add their own game in the project by invoking different methods from the classes.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
